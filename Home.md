@@ -89,3 +89,20 @@ curl -X POST "http://localhost:8000/api/auth/login" \
 docker-compose -f docker-compose.prod.yml up --build -d
 ```
 
+
+## FAQ
+### How to reset the database?
+```bash
+docker-compose down -v
+docker-compose up
+```
+Where are the interactive docs?
+
+    Swagger UI: http://localhost:8000/docs
+
+    ReDoc: http://localhost:8000/redoc
+
+How to check API health?
+```bash
+curl http://localhost:8000/api/health
+```
