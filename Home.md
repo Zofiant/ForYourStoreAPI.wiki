@@ -25,6 +25,31 @@ Welcome to the ForYourStoreAPI documentation - a FastAPI-powered e-commerce solu
 git clone https://github.com/yourusername/ForYourStoreAPI.git
 cd ForYourStoreAPI
 docker-compose up
+```
+
 
 
 The API will be available at http://localhost:8000
+
+
+
+##API Reference
+Base URL
+```
+http://localhost:8000/api/v1
+```
+
+###Endpoints
+####Products
+GET    /products       - List all products
+POST   /products       - Create a product
+GET    /products/{id}  - Get product details
+PUT    /products/{id}  - Update product
+DELETE /products/{id}  - Delete product
+
+####Orders
+
+GET    /orders         - List all orders
+POST   /orders         - Create an order
+GET    /orders/{id}    - Get order details
+UPDATE /orders/{id}    - Update status of order
