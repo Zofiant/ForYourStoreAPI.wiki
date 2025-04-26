@@ -6,7 +6,6 @@ Welcome to the ForYourStoreAPI documentation - a FastAPI-powered e-commerce solu
 - [Authentication](#authentication)
 - [Development Setup](#development-setup)
 - [Deployment](#deployment)
-- [Contributing](#contributing)
 - [FAG](#fag)
 
 ## Quick Start
