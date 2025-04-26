@@ -48,3 +48,44 @@ POST   /orders         - Create an order
 GET    /orders/{id}    - Get order details
 UPDATE /orders/{id}    - Update status of order
 ```
+
+## Authentication
+### Get Access Token
+```http 
+POST /api/auth/login
+```
+### Example:
+```bash
+curl -X POST "http://localhost:8000/api/auth/login" \
+  -H "Content-Type: application/json" \
+  -d '{"username":"admin", "password":"secret"}'
+```
+### Response:
+```json
+{
+  "access_token": "eyJhbGciOi...",
+  "token_type": "bearer",
+  "expires_in": 1800
+}
+```
+
+## Development Setup
+### Structure Of Project
+```
+.
+├── app/
+│   ├── controllers/      # Эндпоинты
+│   ├── config/        # Конфигурация
+│   ├── models/        # Модели БД
+│   ├── schemas/       # Pydantic схемы
+│   └── main.py        # Точка входа
+├── tests/             # Тесты
+└── docker-compose.yml # Docker конфиг
+```
+
+## Deployment
+### Production Docker
+```bash
+docker-compose -f docker-compose.prod.yml up --build -d
+```
+
