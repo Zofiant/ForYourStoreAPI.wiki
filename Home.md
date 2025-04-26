@@ -1,7 +1,5 @@
 Welcome to the ForYourStoreAPI wiki!
 
-![ForYourStoreAPI Logo](https://via.placeholder.com/150x50?text=ForYourStoreAPI)
-
 Welcome to the ForYourStoreAPI documentation - a FastAPI-powered e-commerce solution with Docker support.
 
 ## Table of Contents
