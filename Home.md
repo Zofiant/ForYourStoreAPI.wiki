@@ -26,21 +26,18 @@ git clone https://github.com/yourusername/ForYourStoreAPI.git
 cd ForYourStoreAPI
 docker-compose up
 ```
-
-
-
 The API will be available at http://localhost:8000
 
 
 
-##API Reference
+## API Reference
 Base URL
 ```
 http://localhost:8000/api/v1
 ```
 
-###Endpoints
-####Products
+### Endpoints
+#### Products
 GET    /products       - List all products
 POST   /products       - Create a product
 GET    /products/{id}  - Get product details
