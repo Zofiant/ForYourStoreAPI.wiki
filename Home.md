@@ -96,13 +96,13 @@ docker-compose -f docker-compose.prod.yml up --build -d
 docker-compose down -v
 docker-compose up
 ```
-Where are the interactive docs?
+### Where are the interactive docs?
 
     Swagger UI: http://localhost:8000/docs
 
     ReDoc: http://localhost:8000/redoc
 
-How to check API health?
+### How to check API health?
 ```bash
 curl http://localhost:8000/api/health
 ```
